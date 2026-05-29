@@ -12,10 +12,20 @@ The goal is simple: give authors a studio where they can direct their own story.
 
 ## Demo Videos
 
-|---|---|
-| Platform walkthrough | Generated audiovisual episode |
-| Test | Test 2 |
-|---|---|
+<table>
+  <tr>
+    <td width="50%">App Overview</td>
+    <td width="50%">Generated Audiovisual Episode (w/ Áudio)</td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/7eb4d2ed-9736-4ffe-8d2b-551f616f0ff7" controls width="100%"></video>
+    </td>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/258de86a-d922-4d49-921d-bb9c45daeda3" controls width="100%"></video>
+    </td>
+  </tr>
+</table>
 
 ---
 
