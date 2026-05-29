@@ -570,3 +570,12 @@ The goal of this repository is to show:
 * how the pipeline works;
 * which technical problems were solved;
 * what is currently being explored.
+
+---
+
+## Screenshots
+
+|---|---|
+|---|---|
+| ![Screenshot_64](https://github.com/user-attachments/assets/c43ed9b5-dd31-41b7-9674-debda6729769) | ![Screenshot_63](https://github.com/user-attachments/assets/519fc7fd-c886-44f0-9874-9e61b1ae9d10) |
+| ![Screenshot_62](https://github.com/user-attachments/assets/fd621c94-7b9f-4342-b8ba-a1c96ff35597) | ![Screenshot_61](https://github.com/user-attachments/assets/360f6967-4e03-4194-99d2-109a4c8bc3df) |
